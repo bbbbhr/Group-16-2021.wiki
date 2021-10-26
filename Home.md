@@ -10,7 +10,7 @@ Olivia
 
 ## **Stakeholder register**
 
-![截屏2021-10-19 下午3.07.49.png](https://i.loli.net/2021/10/19/yHzX8Fu7icGtPBl.png)
+![截屏2021-10-26 下午2.46.59.png](https://i.loli.net/2021/10/26/pYsXGwSi2lJCWcH.png)
 ***
 
 ## **PERSONA TEMPLATE**
