@@ -123,3 +123,5 @@ The personas|Chloe,Sella|28th Sep.2021
 
 ## Gantt Chart
 ![截屏2021-10-14 下午3.19.04.png](https://i.loli.net/2021/10/14/uc95QN6RjYTszWm.png)
+# risk register
+https://ufile.io/fv7mq059
